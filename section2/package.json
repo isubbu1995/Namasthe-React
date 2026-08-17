@@ -1,0 +1,27 @@
+{
+  "name": "section2",
+  "version": "1.0.0",
+  "description": "react app developed by subbu",
+  "homepage": "https://github.com/isubbu1995/Namasthe-React#readme",
+  "bugs": {
+    "url": "https://github.com/isubbu1995/Namasthe-React/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isubbu1995/Namasthe-React.git"
+  },
+  "license": "ISC",
+  "author": "subbu",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "browserList":["last 8 versions"]
+}
